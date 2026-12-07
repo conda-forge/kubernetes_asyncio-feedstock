@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "36.1.0"
+  version: "37.3.0"
 
 package:
   name: kubernetes_asyncio
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/k/kubernetes_asyncio/kubernetes_asyncio-${{ version }}.tar.gz
-  sha256: 6d979d82e5ebe490bea298e7843732a2336173236bae28e200434889443d4443
+  sha256: d6c8f206a36a7d3facdf3739fddc91141c3afcdf369c7afb0ce52a3c4c59148b
 
 build:
   number: 0
